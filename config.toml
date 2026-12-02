@@ -1,0 +1,11 @@
+[server]
+enableXsrfProtection = true
+enableCORS = true
+maxUploadSize = 5
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
